@@ -133,3 +133,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Semaphore example demonstrates resource access control with limited concurrent access
