@@ -108,3 +108,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Deadlock example shows how circular wait conditions can cause system deadlock
