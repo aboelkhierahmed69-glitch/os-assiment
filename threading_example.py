@@ -53,3 +53,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Threading example demonstrates concurrent execution of multiple tasks
